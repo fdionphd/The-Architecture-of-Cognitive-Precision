@@ -3,7 +3,7 @@
 ## Moving Beyond Stress Reduction: The Strategic Evolution from Classical to Quantum Mindfulness
 
 - **Date:** October 2023  
-- **Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+- **Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 - **Subject:** Advanced Cognitive Frameworks for Executive Performance  
 - **Keywords:** [Patterned Presence](https://doi.org/10.5281/zenodo.18398622), [Quantum Mindfulness](https://doi.org/10.5281/zenodo.18398352), Cognitive Architecture, Executive Function, [Psychodynamics](https://doi.org/10.5281/zenodo.18398788)
 
@@ -202,4 +202,4 @@ We stand at an inflection point in how sophisticated organizations approach huma
 ---
 
 ### Formal TUOS Press Citation
-F. Dion, Ph.D. (2023). *WHITE PAPER: The Architecture of Cognitive Precision*. TUOS Press. [https://doi.org/10.5281/zenodo.18398624](https://doi.org/10.5281/zenodo.18398624)
+Dion Fryson, Ph.D. (2023). *WHITE PAPER: The Architecture of Cognitive Precision*. TUOS Press. [https://doi.org/10.5281/zenodo.18398624](https://doi.org/10.5281/zenodo.18398624)
